@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" role="img" aria-labelledby="system-light-t system-light-d" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title id="system-light-t">The System</title>
+<desc id="system-light-d">Depositors stake tokens in the Farm Core. Projects pay reward budgets into the Reward Escrow, which pays rewards to depositors. Launch fees are sold in the Fee Auction for WETH, which goes to the Reserve. The Reserve keeps backing, excess and pending liquidity apart. It mints IV to buyers, to stakers and to the owned pool, and pays WETH for IV that is redeemed.</desc>
+<rect width="720" height="640" rx="10" fill="#ffffff"/>
+<rect x="24" y="20" width="176" height="44" rx="6" fill="#f6f8fc" stroke="#09142d" stroke-width="1.3"/>
+<text x="112" y="47" font-size="15" font-weight="600" text-anchor="middle" fill="#09142d">Depositors</text>
+<rect x="272" y="20" width="176" height="44" rx="6" fill="#f6f8fc" stroke="#09142d" stroke-width="1.3"/>
+<text x="360" y="47" font-size="15" font-weight="600" text-anchor="middle" fill="#09142d">Projects</text>
+<rect x="24" y="138" width="176" height="62" rx="6" fill="#f6f8fc" stroke="#09142d" stroke-width="1.3"/>
+<text x="112" y="165" font-size="15" font-weight="600" text-anchor="middle" fill="#09142d">Farm Core</text>
+<text x="112" y="184" font-size="14" font-weight="400" text-anchor="middle" fill="#526079">holds stakes</text>
+<rect x="272" y="138" width="176" height="62" rx="6" fill="#f6f8fc" stroke="#09142d" stroke-width="1.3"/>
+<text x="360" y="165" font-size="15" font-weight="600" text-anchor="middle" fill="#09142d">Reward Escrow</text>
+<text x="360" y="184" font-size="14" font-weight="400" text-anchor="middle" fill="#526079">holds reward budgets</text>
+<rect x="536" y="138" width="160" height="62" rx="6" fill="#f6f8fc" stroke="#09142d" stroke-width="1.3"/>
+<text x="616" y="165" font-size="15" font-weight="600" text-anchor="middle" fill="#09142d">Fee Auction</text>
+<text x="616" y="184" font-size="14" font-weight="400" text-anchor="middle" fill="#526079">sells for WETH</text>
+<polyline points="52,68 52,134" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="46,126 52,134 58,126" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="58,76 52,68 46,76" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="106" font-size="14" font-weight="400" text-anchor="start" fill="#09142d">stake, withdraw</text>
+<polyline points="296,138 296,92 180,92 180,68" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="186,76 180,68 174,76" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="196" y="84" font-size="14" font-weight="400" text-anchor="start" fill="#09142d">rewards</text>
+<polyline points="400,64 400,134" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="394,126 400,134 406,126" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="410" y="106" font-size="14" font-weight="400" text-anchor="start" fill="#09142d">budget and launch fee</text>
+<polyline points="448,169 532,169" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="524,163 532,169 524,175" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="492" y="160" font-size="14" font-weight="400" text-anchor="middle" fill="#09142d">launch fee</text>
+<rect x="24" y="268" width="672" height="128" rx="8" fill="none" stroke="#09142d" stroke-width="1.3"/>
+<text x="38" y="290" font-size="15" font-weight="600" text-anchor="start" fill="#09142d">Reserve</text>
+<rect x="40" y="306" width="200" height="74" rx="6" fill="#f6f8fc" stroke="#076287" stroke-width="2"/>
+<rect x="48" y="316" width="5" height="54" rx="2" fill="#076287"/>
+<text x="144" y="339" font-size="15" font-weight="600" text-anchor="middle" fill="#09142d">Backing</text>
+<text x="144" y="358" font-size="14" font-weight="400" text-anchor="middle" fill="#526079">stands behind every IV</text>
+<rect x="260" y="306" width="200" height="74" rx="6" fill="#f6f8fc" stroke="#215aff" stroke-width="2"/>
+<rect x="268" y="316" width="5" height="54" rx="2" fill="#215aff"/>
+<text x="364" y="339" font-size="15" font-weight="600" text-anchor="middle" fill="#09142d">Excess</text>
+<text x="364" y="358" font-size="14" font-weight="400" text-anchor="middle" fill="#526079">funds growth</text>
+<rect x="480" y="306" width="200" height="74" rx="6" fill="#f6f8fc" stroke="#007657" stroke-width="2"/>
+<rect x="488" y="316" width="5" height="54" rx="2" fill="#007657"/>
+<text x="584" y="339" font-size="15" font-weight="600" text-anchor="middle" fill="#09142d">Pending Liquidity</text>
+<text x="584" y="358" font-size="14" font-weight="400" text-anchor="middle" fill="#526079">funds the owned pool</text>
+<polyline points="112,204 112,264" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="106,256 112,264 118,256" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="118,212 112,204 106,212" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="122" y="239" font-size="14" font-weight="400" text-anchor="start" fill="#09142d">idle WETH at work, recalled when needed</text>
+<polyline points="616,200 616,264" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="610,256 616,264 622,256" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="626" y="239" font-size="14" font-weight="400" text-anchor="start" fill="#09142d">WETH</text>
+<rect x="24" y="496" width="200" height="62" rx="6" fill="#f6f8fc" stroke="#09142d" stroke-width="1.3"/>
+<text x="124" y="523" font-size="15" font-weight="600" text-anchor="middle" fill="#09142d">IV Holders</text>
+<text x="124" y="542" font-size="14" font-weight="400" text-anchor="middle" fill="#526079">hold or redeem</text>
+<rect x="272" y="496" width="176" height="62" rx="6" fill="#f6f8fc" stroke="#09142d" stroke-width="1.3"/>
+<text x="360" y="523" font-size="15" font-weight="600" text-anchor="middle" fill="#09142d">Staking</text>
+<text x="360" y="542" font-size="14" font-weight="400" text-anchor="middle" fill="#526079">pays growth over time</text>
+<rect x="520" y="496" width="176" height="62" rx="6" fill="#f6f8fc" stroke="#09142d" stroke-width="1.3"/>
+<text x="608" y="523" font-size="15" font-weight="600" text-anchor="middle" fill="#09142d">Owned Pool</text>
+<text x="608" y="542" font-size="14" font-weight="400" text-anchor="middle" fill="#526079">IV and WETH</text>
+<polyline points="40,496 40,400" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="46,408 40,400 34,408" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="49" y="450" font-size="14" font-weight="400" text-anchor="start" fill="#09142d">WETH paid</text>
+<polyline points="136,396 136,489" fill="none" stroke="#09142d" stroke-width="5.4" stroke-linejoin="round"/>
+<polyline points="136,396 136,489" fill="none" stroke="#ffffff" stroke-width="2"/>
+<polyline points="130,484 136,492 142,484" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="450" font-size="14" font-weight="400" text-anchor="start" fill="#09142d">new IV</text>
+<polyline points="204,396 204,492" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="198,484 204,492 210,484" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="213" y="441" font-size="14" font-weight="400" text-anchor="start" fill="#09142d">WETH for</text>
+<text x="213" y="459" font-size="14" font-weight="400" text-anchor="start" fill="#09142d">redeemed IV</text>
+<polyline points="360,396 360,489" fill="none" stroke="#09142d" stroke-width="5.4" stroke-linejoin="round"/>
+<polyline points="360,396 360,489" fill="none" stroke="#ffffff" stroke-width="2"/>
+<polyline points="354,484 360,492 366,484" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="372" y="450" font-size="14" font-weight="400" text-anchor="start" fill="#09142d">growth</text>
+<polyline points="568,396 568,492" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="562,484 568,492 574,484" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="450" font-size="14" font-weight="400" text-anchor="end" fill="#09142d">WETH</text>
+<polyline points="648,396 648,489" fill="none" stroke="#09142d" stroke-width="5.4" stroke-linejoin="round"/>
+<polyline points="648,396 648,489" fill="none" stroke="#ffffff" stroke-width="2"/>
+<polyline points="642,484 648,492 654,484" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="660" y="450" font-size="14" font-weight="400" text-anchor="start" fill="#09142d">IV</text>
+<polyline points="228,527 268,527" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="260,521 268,527 260,533" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236,533 228,527 236,521" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="248" y="518" font-size="14" font-weight="400" text-anchor="middle" fill="#09142d">stake</text>
+<polyline points="24,603 60,603" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="52,597 60,603 52,609" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="608" font-size="14" font-weight="400" text-anchor="start" fill="#526079">WETH or tokens move</text>
+<polyline points="232,603 265,603" fill="none" stroke="#09142d" stroke-width="5.4" stroke-linejoin="round"/>
+<polyline points="232,603 265,603" fill="none" stroke="#ffffff" stroke-width="2"/>
+<polyline points="260,597 268,603 260,609" fill="none" stroke="#09142d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="280" y="608" font-size="14" font-weight="400" text-anchor="start" fill="#526079">new IV is minted</text>
+</svg>

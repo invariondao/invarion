@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-labelledby="epoch-step-dark-t epoch-step-dark-d" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title id="epoch-step-dark-t">One Epoch Step</title>
+<desc id="epoch-step-dark-d">Anyone calls the epoch step. If an epoch has not passed, the call reverts. Otherwise all uncounted WETH is counted and split, a liquidity step is tried, and a growth step is tried. A skipped step leaves its amount where it was. New IV for stakers is released over time.</desc>
+<rect width="720" height="560" rx="10" fill="#0d1117"/>
+<text x="64" y="34" font-size="15" font-weight="600" text-anchor="start" fill="#f9fbff">Anyone calls advanceEpoch(). The caller is paid nothing.</text>
+<polyline points="230,44 230,62" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="224,54 230,62 236,54" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="38" cy="103" r="14" fill="none" stroke="#adbce0" stroke-width="1.3"/>
+<text x="38" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="#f9fbff">1</text>
+<rect x="64" y="66" width="332" height="74" rx="6" fill="#10182a" stroke="#f9fbff" stroke-width="1.3"/>
+<text x="230" y="99" font-size="15" font-weight="600" text-anchor="middle" fill="#f9fbff">Time</text>
+<text x="230" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">One epoch has passed since the last step</text>
+<rect x="484" y="74" width="212" height="58" rx="6" fill="#10182a" stroke="#f9fbff" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="590" y="99" font-size="15" font-weight="600" text-anchor="middle" fill="#f9fbff">Too early</text>
+<text x="590" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">The call reverts</text>
+<polyline points="396,103 480,103" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="472,97 480,103 472,109" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="438" y="95" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">or</text>
+<polyline points="230,140 230,160" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="224,152 230,160 236,152" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="38" cy="201" r="14" fill="none" stroke="#adbce0" stroke-width="1.3"/>
+<text x="38" y="206" font-size="14" font-weight="600" text-anchor="middle" fill="#f9fbff">2</text>
+<rect x="64" y="164" width="332" height="74" rx="6" fill="#10182a" stroke="#f9fbff" stroke-width="1.3"/>
+<text x="230" y="188" font-size="15" font-weight="600" text-anchor="middle" fill="#f9fbff">Count</text>
+<text x="230" y="207" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">All uncounted WETH is split between</text>
+<text x="230" y="225" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">pending liquidity and excess</text>
+<rect x="484" y="172" width="212" height="58" rx="6" fill="#10182a" stroke="#f9fbff" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="590" y="197" font-size="15" font-weight="600" text-anchor="middle" fill="#f9fbff">Nothing arrived</text>
+<text x="590" y="216" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">Nothing is added</text>
+<polyline points="396,201 480,201" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="472,195 480,201 472,207" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="438" y="193" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">or</text>
+<polyline points="230,238 230,258" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="224,250 230,258 236,250" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="38" cy="299" r="14" fill="none" stroke="#adbce0" stroke-width="1.3"/>
+<text x="38" y="304" font-size="14" font-weight="600" text-anchor="middle" fill="#f9fbff">3</text>
+<rect x="64" y="262" width="332" height="74" rx="6" fill="#10182a" stroke="#65efbb" stroke-width="2"/>
+<rect x="72" y="272" width="5" height="54" rx="2" fill="#65efbb"/>
+<text x="234" y="286" font-size="15" font-weight="600" text-anchor="middle" fill="#f9fbff">Liquidity Step</text>
+<text x="234" y="305" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">Pending liquidity adds WETH and new IV</text>
+<text x="234" y="323" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">to the owned pool, and backs that IV</text>
+<rect x="484" y="270" width="212" height="58" rx="6" fill="#10182a" stroke="#f9fbff" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="590" y="295" font-size="15" font-weight="600" text-anchor="middle" fill="#f9fbff">Skipped</text>
+<text x="590" y="314" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">Pending liquidity waits</text>
+<polyline points="396,299 480,299" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="472,293 480,299 472,305" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="438" y="291" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">or</text>
+<polyline points="230,336 230,356" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="224,348 230,356 236,348" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="38" cy="397" r="14" fill="none" stroke="#adbce0" stroke-width="1.3"/>
+<text x="38" y="402" font-size="14" font-weight="600" text-anchor="middle" fill="#f9fbff">4</text>
+<rect x="64" y="360" width="332" height="74" rx="6" fill="#10182a" stroke="#639dff" stroke-width="2"/>
+<rect x="72" y="370" width="5" height="54" rx="2" fill="#639dff"/>
+<text x="234" y="384" font-size="15" font-weight="600" text-anchor="middle" fill="#f9fbff">Growth Step</text>
+<text x="234" y="403" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">Excess becomes backing</text>
+<text x="234" y="421" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">New IV is minted for stakers</text>
+<rect x="484" y="368" width="212" height="58" rx="6" fill="#10182a" stroke="#f9fbff" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="590" y="393" font-size="15" font-weight="600" text-anchor="middle" fill="#f9fbff">Skipped</text>
+<text x="590" y="412" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">Excess waits</text>
+<polyline points="396,397 480,397" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="472,391 480,397 472,403" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="438" y="389" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">or</text>
+<polyline points="230,434 230,454" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="224,446 230,454 236,446" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="38" cy="495" r="14" fill="none" stroke="#adbce0" stroke-width="1.3"/>
+<text x="38" y="500" font-size="14" font-weight="600" text-anchor="middle" fill="#f9fbff">5</text>
+<rect x="64" y="458" width="332" height="74" rx="6" fill="#10182a" stroke="#f9fbff" stroke-width="1.3"/>
+<text x="230" y="482" font-size="15" font-weight="600" text-anchor="middle" fill="#f9fbff">Release</text>
+<text x="230" y="501" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">After the call, the new IV flows</text>
+<text x="230" y="519" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">to stakers over the stream length</text>
+<rect x="484" y="466" width="212" height="58" rx="6" fill="#10182a" stroke="#f9fbff" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="590" y="491" font-size="15" font-weight="600" text-anchor="middle" fill="#f9fbff">Too little is staked</text>
+<text x="590" y="510" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">The stream waits</text>
+<polyline points="396,495 480,495" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="472,489 480,495 472,501" fill="none" stroke="#f9fbff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="438" y="487" font-size="14" font-weight="400" text-anchor="middle" fill="#adbce0">or</text>
+</svg>
