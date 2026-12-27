@@ -94,4 +94,4 @@ Please report a vulnerability in private. See [SECURITY.md](SECURITY.md).
 
 ## Licences
 
-Planned: Business Source License 1.1 for the contracts, MIT for the interfaces, CC0 for the safety standard. Licensor: Invarion Labs (Cayman Islands). See [LICENSE-NOTICE.md](LICENSE-NOTICE.md).
+Planned: Business Source License 1.1 for the contracts, MIT for the interfaces, the proofs and the reference model, CC0 for the safety standard, CC BY 4.0 for documentation text and diagrams. All rights are reserved for the name and the artwork. Licensor: Invarion Labs (Cayman Islands). See [LICENSE-NOTICE.md](LICENSE-NOTICE.md).
